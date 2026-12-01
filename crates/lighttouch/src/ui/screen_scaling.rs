@@ -39,7 +39,7 @@ impl Screen {
     fn label(self) -> &'static str {
         match self {
             Self::Classic => "iPhone, iPod touch",
-            Self::Retina => "iPhone 4, iPod touch 4G",
+            Self::Retina => "iPhone 4, iPhone 4S, iPod touch 4G",
             Self::Tall => "iPhone 5",
             Self::Ipad => "iPad",
         }

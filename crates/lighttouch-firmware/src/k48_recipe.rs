@@ -265,6 +265,7 @@ impl Board for K48Board {
         match self.board {
             Hardware::N81 => "ipod4",
             Hardware::N90 => "iphone4",
+            Hardware::N94 => "iphone4s",
             Hardware::N88 => "iphone3gs",
             Hardware::N18 => "ipod3",
             _ => "ipad1",

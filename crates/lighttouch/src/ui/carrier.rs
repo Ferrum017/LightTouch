@@ -469,7 +469,7 @@ fn unavailable_reason(app: &App) -> String {
     match app.model.current() {
         None => "Select an iPhone to change its carrier, calls and texts.".to_string(),
         Some(d) => format!(
-            "{} has no phone modem. Carrier settings apply to the original iPhone, iPhone 3GS, iPhone 4 and iPhone 5.",
+            "{} has no phone modem. Carrier settings apply to the original iPhone, iPhone 3GS, iPhone 4, iPhone 4S and iPhone 5.",
             d.model
         ),
     }

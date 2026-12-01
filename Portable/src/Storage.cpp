@@ -301,7 +301,7 @@ static BootRoute boot_route(const std::string &board, const Json &lock) {
         {"n72ap", {BootFamily::S5L8720, false}}, {"n18ap", {BootFamily::A4, false}},
         {"n88ap", {BootFamily::A4, true}},       {"k48ap", {BootFamily::A4, false}},
         {"n81ap", {BootFamily::A4, false}},      {"n90ap", {BootFamily::A4, true}},
-        {"n42ap", {BootFamily::A4, true}}};
+        {"n94ap", {BootFamily::A4, true}},       {"n42ap", {BootFamily::A4, true}}};
     const auto b = boards.find(board);
     require(b != boards.end(), "no boot route for board " + board, LT_UNSUPPORTED);
     BootRoute r{b->second.first, "", b->second.second, {}};

@@ -132,7 +132,7 @@ impl Skin {
             Some(b) if b.starts_with("n81") => Self::IPOD_TOUCH_4,
             Some(b) if b.starts_with("n42") => Self::IPHONE_5,
             Some(b) if b.starts_with("k48") => Self::IPAD,
-            Some(b) if ["m68", "n82", "n88", "n90"].iter().any(|p| b.starts_with(p)) => Self::IPHONE,
+            Some(b) if ["m68", "n82", "n88", "n90", "n94"].iter().any(|p| b.starts_with(p)) => Self::IPHONE,
             _ => Self::IPOD_TOUCH_2,
         }
     }
@@ -295,7 +295,7 @@ pub fn real_scale(
 /// 640 x 1136 and the iPad's 768 x 1024.
 pub fn screen_pixels(board: Option<&str>) -> [u32; 2] {
     match board {
-        Some(b) if b.starts_with("n81") || b.starts_with("n90") => [640, 960],
+        Some(b) if b.starts_with("n81") || b.starts_with("n90") || b.starts_with("n94") => [640, 960],
         Some(b) if b.starts_with("n42") => [640, 1136],
         Some(b) if b.starts_with("k48") => [768, 1024],
         _ => [320, 480],

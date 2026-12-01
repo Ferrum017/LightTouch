@@ -295,6 +295,27 @@ impl Board {
         }
     }
 
+    /// iPhone 4S (S5L8940): 512 MiB DRAM at 0x80000000, 640x960 Retina panel.
+    pub fn n94() -> Board {
+        Board {
+            fb_width: 640,
+            fb_height: 960,
+            rotation: 0,
+            scale: 2,
+            board_id: 0x08,
+            model_number: "MD235",
+            dram: 0x2000_0000,
+            physical_base: 0x8000_0000,
+            radio: true,
+            platform_name: "s5l8940x",
+            chip_id: 0x8940,
+            clocks: vec![24_000_000; 512],
+            dot_pitch: Some(326),
+            chip_revision: 0x20,
+            ..Board::base(640, 960, 0, 2, 0x08, "MD235")
+        }
+    }
+
     /// iPhone 5 (S5L8950): its own kernel, DT, memory map and native panel.
     pub fn n42() -> Board {
         Board {
@@ -337,6 +358,7 @@ impl Board {
         match board {
             "n81ap" => Board::n81(),
             "n90ap" => Board::n90(),
+            "n94ap" => Board::n94(),
             "n88ap" => Board::n88(),
             "n18ap" => Board::n18(),
             _ => Board::k48(),
@@ -361,6 +383,7 @@ impl Board {
         match first.as_str() {
             "N81AP" => Board::n81(),
             "N90AP" => Board::n90(),
+            "N94AP" => Board::n94(),
             "N88AP" => Board::n88(),
             "N18AP" => Board::n18(),
             "N42AP" => Board::n42(),
